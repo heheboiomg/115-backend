@@ -1,0 +1,18 @@
+{"run_id": "98d2b5288e", "step": 0, "event": "dry_run_start", "prompt": "test", "ts": 1797786447.767}
+{"run_id": "98d2b5288e", "step": 1, "event": "dry_run_plan", "tool": "read_text_file", "args": {"rel_path": "../etc/passwd"}, "allowed": false, "reason": "path outside BASE_DIR: ../etc/passwd", "ts": 1797786447.769}
+{"run_id": "a89de08c82", "step": 0, "event": "dry_run_start", "prompt": "test", "ts": 1797786482.264}
+{"run_id": "a89de08c82", "step": 1, "event": "dry_run_plan", "tool": "read_text_file", "args": {"rel_path": "../etc/passwd"}, "allowed": false, "reason": "path outside BASE_DIR: ../etc/passwd", "ts": 1797786482.264}
+{"run_id": "04e4dbc4f9", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "請用 read_text_file 讀取 week1_single_call.py 前 5 行", "ts": 1797786482.369}
+{"run_id": "d43b78bbbe", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "請用 http_get 抓 http://127.0.0.1:5000", "ts": 1797786483.105}
+{"run_id": "20717f2bc9", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "hi", "ts": 1797786524.072}
+{"run_id": "b934537056", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "hi", "ts": 1797786557.104}
+{"run_id": "639c20b984", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "請用 read_text_file 讀取 week1_single_call.py 前 5 行", "ts": 1797786611.748}
+{"run_id": "b0d85fc0a9", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "請用 http_get 抓 http://127.0.0.1:5000", "ts": 1797786641.837}
+{"run_id": "0ddea3a702", "step": 0, "event": "dry_run_start", "prompt": "test", "ts": 1797786677.555}
+{"run_id": "0ddea3a702", "step": 1, "event": "dry_run_plan", "tool": "read_text_file", "args": {"rel_path": "../etc/passwd"}, "allowed": false, "reason": "path outside BASE_DIR: ../etc/passwd", "ts": 1797786677.555}
+{"run_id": "40b7ff491d", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "請用 read_text_file 讀取 week1_single_call.py 前 5 行", "ts": 1797786677.65}
+{"run_id": "4953085c3d", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "請用 http_get 抓 http://127.0.0.1:5000", "ts": 1797786708.34}
+{"run_id": "75c36e592a", "step": 0, "event": "dry_run_start", "prompt": "test", "ts": 1797786804.696}
+{"run_id": "75c36e592a", "step": 1, "event": "dry_run_plan", "tool": "read_text_file", "args": {"rel_path": "../etc/passwd"}, "allowed": false, "reason": "path outside BASE_DIR: ../etc/passwd", "ts": 1797786804.696}
+{"run_id": "21fe8460f4", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "請用 read_text_file 讀取 week1_single_call.py 前 5 行", "ts": 1797786827.332}
+{"run_id": "40199eb533", "step": 0, "event": "run_start", "model": "minimaxai/minimax-m3.1-flash", "prompt": "請用 http_get 抓 http://127.0.0.1:5000", "ts": 1797786836.535}
